@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tpsmod",
+  "version": "${version}",
+  "name": "TPS Mod",
+  "environment": "client",
+  "entrypoints": { "main": ["com.example.tpsmod.TpsMod"] },
+  "mixins": ["tpsmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
